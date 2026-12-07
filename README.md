@@ -71,7 +71,7 @@ An interactive Power BI dashboard was developed to visualize customer shopping b
 
 <!-- Add your Power BI dashboard screenshot to the repository and update the filename below. -->
 
-![Power BI Dashboard](dashboard_preview.png)
+![Power BI Dashboard](dashboard_preview.png.png)
 
 ## Key Business Recommendations
 
